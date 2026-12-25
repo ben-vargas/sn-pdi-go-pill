@@ -5,7 +5,7 @@ name: Repository Keepalive
 
 on:
   schedule:
-    - cron: '0 12 1 */2 *'  # 1st of every other month at noon UTC
+    - cron: '17 12 1,15 * *'  # 1st and 15th of every month at 12:17 UTC
   workflow_dispatch:
 
 permissions:
